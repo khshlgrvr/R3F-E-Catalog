@@ -10,11 +10,13 @@ export function Kitchen(props) {
   const { nodes, materials } = useGLTF('./models/Kitchen.gltf')
   return (
     <group {...props} dispose={null}>
+      {/* main building wall */}
       <group position={[0, 1.3, 0]} scale={[3.422, 1.3, 3.422]}>
         <mesh geometry={nodes.Cube_1.geometry} material={materials.Ceiling} />
         <mesh geometry={nodes.Cube_2.geometry} material={materials.Wall} />
         <mesh geometry={nodes.Cube_3.geometry} material={materials['Wooden floor']} />
       </group>
+      
       <group position={[0, 0.5, 2.996]} scale={[1, 0.5, 0.44]}>
         <mesh geometry={nodes.Cube001.geometry} material={materials.Main} />
         <mesh geometry={nodes.Cube001_1.geometry} material={materials['Material.003']} />

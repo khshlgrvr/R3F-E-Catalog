@@ -11,6 +11,7 @@ export const Experience = () => {
       />
       
       <OrbitControls autoRotateSpeed={1} zoomSpeed={0.75} minPolarAngle={Math.PI/4 } maxPolarAngle={Math.PI } />
+      
       <Kitchen />
     </>
   );
